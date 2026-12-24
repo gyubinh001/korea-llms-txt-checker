@@ -1,0 +1,3 @@
+# Cafe Example
+
+We are a small cafe in Seoul. Come visit us!

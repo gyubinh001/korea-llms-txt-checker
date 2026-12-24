@@ -1,0 +1,33 @@
+# Han River Coffee Roasters (fictional example)
+
+> Small-batch coffee roasted in Seoul, shipping across Korea.
+
+This is a fictional example file used to test check_llms.py. Every name, price and contact detail below is made up.
+
+## Products
+
+- [House Blend 500 g](https://roastery.example.kr/products/house-blend): 24,000원 (VAT included) - in stock
+- [Single Origin Ethiopia 200 g](https://roastery.example.kr/products/ethiopia): 19,500원 (VAT included) - in stock
+- [Cold Brew Bottle 1 L](https://roastery.example.kr/products/cold-brew): 9,800원 (VAT included) - out of stock
+
+## Pricing and VAT
+
+- All prices are in KRW and include VAT (부가세 포함).
+- Listed prices are valid until 2027-06-30.
+
+## Shipping
+
+- Standard shipping fee: 3,000원; free for orders over 40,000원.
+- Jeju and remote islands: extra 5,000원 (제주·도서산간 추가 배송비).
+- Dispatch: within 1-2 business days.
+
+## Returns and refunds
+
+- Withdrawal (청약철회): within 7 days of delivery.
+- Refund: within 3 business days after we receive the returned item.
+- Return shipping fee: 3,000원 for change of mind; seller pays for defects.
+
+## Contact
+
+- Email: help@roastery.example.kr
+- Hours: Mon-Fri 10:00-17:00 KST
