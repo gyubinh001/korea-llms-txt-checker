@@ -147,7 +147,7 @@ python3 check_llms.py 내_llms.txt --json             # JSON 출력
 
 - 이 체커는 **키워드 휴리스틱**이며 법률 자문이 아니고, AI 검색 인용·순위를 보장하지 않습니다. 실제로 제공하지 않는 조건을 키워드로만 채워 넣지 마세요(표시광고법 위반 위험).
 - 전체 5모듈 키트(생성기 + GEO 14항목 리포트 + 신뢰 영수증 + 한국 특화 도구 4종 + 데이터셋 3종 + 판례 16건 법무 검토)는 **$15 단일가**: [Gumroad (EN)](https://gyubinh.gumroad.com/l/korea-ai-agent-readiness-kit) · [Payhip (EN)](https://payhip.com/b/2Gp1D) · [Gumroad (JA)](https://gyubinh.gumroad.com/l/korea-ai-agent-readiness-kit-ja) · [Gumroad (ZH)](https://gyubinh.gumroad.com/l/korea-ai-agent-readiness-kit-zh)
-- 한국어판 전체 키트는 크몽 **`#980003`**으로 심사 중입니다(승인 후 19,000원 단일 파일로 공개 예정).
+- 한국어판 전체 키트는 크몽 서비스 번호 `#980003`으로 심사 중입니다(승인 후 19,000원 단일 파일로 공개 예정).
 
 ## License
 
